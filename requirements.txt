@@ -1,0 +1,4 @@
+requests>=2.28.0
+pyinstaller>=6.0.0
+PySocks>=1.7.0
+discord-webhook>=1.4.1
